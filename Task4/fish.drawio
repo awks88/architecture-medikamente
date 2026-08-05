@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36">
+  <diagram id="FHg7yCLnCfsoKZUiWlN7" name="Page-2">
+    <mxGraphModel dx="3055" dy="2003" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-1" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#333333;strokeWidth=4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="713" y="808" as="sourcePoint" />
+            <mxPoint x="2048" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C0392B;strokeColor=#7B1F1F;fontColor=#FFFFFF;fontSize=15;arcSize=14;" value="&lt;b&gt;Узкие места&lt;br&gt;при миграции&lt;/b&gt;&lt;br&gt;&lt;br&gt;Монолит на Excel и 1С →&lt;br&gt;микросервисы,&lt;br&gt;пятикратный рост данных" vertex="1">
+          <mxGeometry height="160" width="300" x="2053" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontSize=14;arcSize=20;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="46" width="280" x="783" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-4" parent="1" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;fontSize=12;spacingLeft=4;" value="• Один физический сервер&lt;br&gt;• Нет опыта Kubernetes&lt;br&gt;• Нет тестовой среды&lt;br&gt;• Восстановление из бэкапа не проверялось" vertex="1">
+          <mxGeometry height="150" width="290" x="783" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-5" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1168BD;strokeWidth=3;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="923" y="648" as="sourcePoint" />
+            <mxPoint x="1063" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontSize=14;arcSize=20;" value="Данные" vertex="1">
+          <mxGeometry height="46" width="280" x="1193" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-7" parent="1" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;fontSize=12;spacingLeft=4;" value="• ФИО дублируются&lt;br&gt;• ПДн в именах файлов и папок&lt;br&gt;• Нечем сверить результат переноса" vertex="1">
+          <mxGeometry height="150" width="290" x="1193" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-8" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1168BD;strokeWidth=3;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1333" y="648" as="sourcePoint" />
+            <mxPoint x="1473" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontSize=14;arcSize=20;" value="Программное обеспечение" vertex="1">
+          <mxGeometry height="46" width="280" x="1603" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-10" parent="1" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;fontSize=12;spacingLeft=4;" value="• Бизнес-логика зашита в конфигурацию 1С&lt;br&gt;• Автотестов нет&lt;br&gt;• Нет версионирования схемы данных&lt;br&gt;• Монолит нельзя разделить по частям как есть" vertex="1">
+          <mxGeometry height="150" width="300" x="1603" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-11" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1168BD;strokeWidth=3;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1743" y="648" as="sourcePoint" />
+            <mxPoint x="1883" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontSize=14;arcSize=20;" value="Интеграции" vertex="1">
+          <mxGeometry height="46" width="280" x="783" y="1142" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-13" parent="1" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;fontSize=12;spacingLeft=4;" value="• У лаборатории нет API&lt;br&gt;• Exchange и AD завязаны на Windows Server&lt;br&gt;• Нет контрактов API между будущими сервисами&lt;br&gt;• Синхронные вызовы" vertex="1">
+          <mxGeometry height="150" width="310" x="783" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-14" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1168BD;strokeWidth=3;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="923" y="968" as="sourcePoint" />
+            <mxPoint x="1063" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontSize=14;arcSize=20;" value="Персонал" vertex="1">
+          <mxGeometry height="46" width="280" x="1193" y="1142" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-16" parent="1" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;fontSize=12;spacingLeft=4;" value="• ИТ-отдел три человека на всю миграцию&lt;br&gt;• Нет опыта микросервисов&lt;br&gt;• Один сетевой админ&lt;br&gt;• Нет DevOps и SRE" vertex="1">
+          <mxGeometry height="150" width="300" x="1193" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-17" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1168BD;strokeWidth=3;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1333" y="968" as="sourcePoint" />
+            <mxPoint x="1473" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontSize=14;arcSize=20;" value="Процессы" vertex="1">
+          <mxGeometry height="46" width="280" x="1603" y="1142" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-19" parent="1" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;fontSize=12;spacingLeft=4;" value="• Нет CI/CD&lt;br&gt;• Нет мониторинга&lt;br&gt;• Нет плана отката&lt;br&gt;• Требования по нагрузке не заданы в цифрах" vertex="1">
+          <mxGeometry height="150" width="310" x="1603" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="pxs2ZMaUPToebzKYbs_4-20" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1168BD;strokeWidth=3;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1743" y="968" as="sourcePoint" />
+            <mxPoint x="1883" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
